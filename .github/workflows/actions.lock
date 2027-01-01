@@ -8,7 +8,7 @@ workflows:
     '.github/workflows/binaries-update.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
-        - 'stefanzweifel/git-auto-commit-action@v7.2.1'
+        - 'stefanzweifel/git-auto-commit-action@v7.3.1'
     '.github/workflows/ci.yaml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-go@v7.1.0'
@@ -25,8 +25,8 @@ dependencies:
         commit: 'sha1-d8cbb8045d7f43706b9177cceb36c1f91a6644d5'
         owner_id: 44036562
         repo_id: 192624594
-    'stefanzweifel/git-auto-commit-action@v7.2.1':
-        ref: 'v7.2.1'
-        commit: 'sha1-d0b01107b5db882071f96de5dd4b54961ea93f4c'
+    'stefanzweifel/git-auto-commit-action@v7.3.1':
+        ref: 'v7.3.1'
+        commit: 'sha1-ba8f12b1ba51822476f48735ae8e6308bd9f8be6'
         owner_id: 1080923
         repo_id: 191163758
